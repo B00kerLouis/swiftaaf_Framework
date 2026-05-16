@@ -1,0 +1,10 @@
+Build/
+DerivedData/
+.DerivedData/
+*.xcuserstate
+xcuserdata/
+.DS_Store
+*.xcresult
+*.aaf
+*.mxf
+*.mov
