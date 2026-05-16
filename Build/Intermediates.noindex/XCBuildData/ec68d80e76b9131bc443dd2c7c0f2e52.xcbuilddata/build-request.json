@@ -1,0 +1,62 @@
+{
+  "buildCommand" : {
+    "command" : "build",
+    "skipDependencies" : false,
+    "style" : "buildOnly"
+  },
+  "configuredTargets" : [
+    {
+      "guid" : "6b5e00f91947bc7bac0a2aa2c4158433c5922153cd685b592270ff7672eaadba"
+    }
+  ],
+  "containerPath" : "/Volumes/HP_SSD_FX900_Pro /Xcode_WorkSpace/swiftaaf_Framework/swiftaaf_Framework.xcodeproj",
+  "continueBuildingAfterErrors" : false,
+  "dependencyScope" : "workspace",
+  "enableIndexBuildArena" : false,
+  "hideShellScriptEnvironment" : false,
+  "parameters" : {
+    "action" : "build",
+    "activeArchitecture" : "arm64",
+    "activeRunDestination" : {
+      "disableOnlyActiveArch" : false,
+      "platform" : "macosx",
+      "sdk" : "macosx26.2",
+      "sdkVariant" : "macos",
+      "supportedArchitectures" : [
+        "arm64e",
+        "arm64",
+        "x86_64"
+      ],
+      "targetArchitecture" : "arm64"
+    },
+    "arenaInfo" : {
+      "buildIntermediatesPath" : "/Volumes/HP_SSD_FX900_Pro /Xcode_WorkSpace/swiftaaf_Framework/Build/Intermediates.noindex",
+      "buildProductsPath" : "/Volumes/HP_SSD_FX900_Pro /Xcode_WorkSpace/swiftaaf_Framework/Build/Products",
+      "derivedDataPath" : "/Users/sunyun_louis/Library/Developer/Xcode/DerivedData",
+      "indexDataStoreFolderPath" : "/Users/sunyun_louis/Library/Developer/Xcode/DerivedData/swiftaaf_Framework-fvcmsebwzeuunxbjsklvqallptop/Index.noindex/DataStore",
+      "indexEnableDataStore" : true,
+      "indexPCHPath" : "/Users/sunyun_louis/Library/Developer/Xcode/DerivedData/swiftaaf_Framework-fvcmsebwzeuunxbjsklvqallptop/Index.noindex/PrecompiledHeaders",
+      "pchPath" : "/Volumes/HP_SSD_FX900_Pro /Xcode_WorkSpace/swiftaaf_Framework/Build/Intermediates.noindex/PrecompiledHeaders"
+    },
+    "configurationName" : "Release",
+    "overrides" : {
+      "synthesized" : {
+        "table" : {
+          "CLANG_COVERAGE_MAPPING" : "YES",
+          "CLANG_PROFILE_DATA_DIRECTORY" : "/Volumes/HP_SSD_FX900_Pro /Xcode_WorkSpace/swiftaaf_Framework/Build/Intermediates.noindex/CodeCoverage/ProfileData",
+          "ENABLE_PREVIEWS" : "NO",
+          "ENABLE_XOJIT_PREVIEWS" : "YES",
+          "ONLY_ACTIVE_ARCH" : "YES",
+          "TOOLCHAINS" : "com.apple.dt.toolchain.Metal.32023.864 $(inherited)"
+        }
+      }
+    }
+  },
+  "qos" : "default",
+  "schemeCommand" : "launch",
+  "showNonLoggedProgress" : true,
+  "useDryRun" : false,
+  "useImplicitDependencies" : true,
+  "useLegacyBuildLocations" : false,
+  "useParallelTargets" : true
+}

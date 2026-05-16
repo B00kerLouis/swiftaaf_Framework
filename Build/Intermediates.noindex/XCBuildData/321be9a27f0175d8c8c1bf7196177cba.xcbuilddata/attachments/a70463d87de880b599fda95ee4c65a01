@@ -1,0 +1,161 @@
+{
+  "" : {
+    "const-values" : "/Volumes/HP_SSD_FX900_Pro /Xcode_WorkSpace/swiftaaf_Framework/Build/Intermediates.noindex/swiftaaf_Framework.build/Release/swiftaaf_Framework.build/Objects-normal/arm64/swiftaaf_Framework-primary.swiftconstvalues",
+    "dependencies" : "/Volumes/HP_SSD_FX900_Pro /Xcode_WorkSpace/swiftaaf_Framework/Build/Intermediates.noindex/swiftaaf_Framework.build/Release/swiftaaf_Framework.build/Objects-normal/arm64/swiftaaf_Framework-primary.d",
+    "diagnostics" : "/Volumes/HP_SSD_FX900_Pro /Xcode_WorkSpace/swiftaaf_Framework/Build/Intermediates.noindex/swiftaaf_Framework.build/Release/swiftaaf_Framework.build/Objects-normal/arm64/swiftaaf_Framework-primary.dia",
+    "emit-module-dependencies" : "/Volumes/HP_SSD_FX900_Pro /Xcode_WorkSpace/swiftaaf_Framework/Build/Intermediates.noindex/swiftaaf_Framework.build/Release/swiftaaf_Framework.build/Objects-normal/arm64/swiftaaf_Framework-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Volumes/HP_SSD_FX900_Pro /Xcode_WorkSpace/swiftaaf_Framework/Build/Intermediates.noindex/swiftaaf_Framework.build/Release/swiftaaf_Framework.build/Objects-normal/arm64/swiftaaf_Framework-primary-emit-module.dia",
+    "pch" : "/Volumes/HP_SSD_FX900_Pro /Xcode_WorkSpace/swiftaaf_Framework/Build/Intermediates.noindex/swiftaaf_Framework.build/Release/swiftaaf_Framework.build/Objects-normal/arm64/swiftaaf_Framework-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Volumes/HP_SSD_FX900_Pro /Xcode_WorkSpace/swiftaaf_Framework/Build/Intermediates.noindex/swiftaaf_Framework.build/Release/swiftaaf_Framework.build/Objects-normal/arm64/swiftaaf_Framework-primary.swiftdeps"
+  },
+  "/Volumes/HP_SSD_FX900_Pro /Xcode_WorkSpace/swiftaaf_Framework/swiftaaf_Framework/CFB/CFBConstants.swift" : {
+    "index-unit-output-path" : "/swiftaaf_Framework.build/Release/swiftaaf_Framework.build/Objects-normal/arm64/CFBConstants.o",
+    "llvm-bc" : "/Volumes/HP_SSD_FX900_Pro /Xcode_WorkSpace/swiftaaf_Framework/Build/Intermediates.noindex/swiftaaf_Framework.build/Release/swiftaaf_Framework.build/Objects-normal/arm64/CFBConstants.bc",
+    "object" : "/Volumes/HP_SSD_FX900_Pro /Xcode_WorkSpace/swiftaaf_Framework/Build/Intermediates.noindex/swiftaaf_Framework.build/Release/swiftaaf_Framework.build/Objects-normal/arm64/CFBConstants.o"
+  },
+  "/Volumes/HP_SSD_FX900_Pro /Xcode_WorkSpace/swiftaaf_Framework/swiftaaf_Framework/CFB/CFBDirectoryEntry.swift" : {
+    "index-unit-output-path" : "/swiftaaf_Framework.build/Release/swiftaaf_Framework.build/Objects-normal/arm64/CFBDirectoryEntry.o",
+    "llvm-bc" : "/Volumes/HP_SSD_FX900_Pro /Xcode_WorkSpace/swiftaaf_Framework/Build/Intermediates.noindex/swiftaaf_Framework.build/Release/swiftaaf_Framework.build/Objects-normal/arm64/CFBDirectoryEntry.bc",
+    "object" : "/Volumes/HP_SSD_FX900_Pro /Xcode_WorkSpace/swiftaaf_Framework/Build/Intermediates.noindex/swiftaaf_Framework.build/Release/swiftaaf_Framework.build/Objects-normal/arm64/CFBDirectoryEntry.o"
+  },
+  "/Volumes/HP_SSD_FX900_Pro /Xcode_WorkSpace/swiftaaf_Framework/swiftaaf_Framework/CFB/CFBStream.swift" : {
+    "index-unit-output-path" : "/swiftaaf_Framework.build/Release/swiftaaf_Framework.build/Objects-normal/arm64/CFBStream.o",
+    "llvm-bc" : "/Volumes/HP_SSD_FX900_Pro /Xcode_WorkSpace/swiftaaf_Framework/Build/Intermediates.noindex/swiftaaf_Framework.build/Release/swiftaaf_Framework.build/Objects-normal/arm64/CFBStream.bc",
+    "object" : "/Volumes/HP_SSD_FX900_Pro /Xcode_WorkSpace/swiftaaf_Framework/Build/Intermediates.noindex/swiftaaf_Framework.build/Release/swiftaaf_Framework.build/Objects-normal/arm64/CFBStream.o"
+  },
+  "/Volumes/HP_SSD_FX900_Pro /Xcode_WorkSpace/swiftaaf_Framework/swiftaaf_Framework/CFB/CompoundFileBinary.swift" : {
+    "index-unit-output-path" : "/swiftaaf_Framework.build/Release/swiftaaf_Framework.build/Objects-normal/arm64/CompoundFileBinary.o",
+    "llvm-bc" : "/Volumes/HP_SSD_FX900_Pro /Xcode_WorkSpace/swiftaaf_Framework/Build/Intermediates.noindex/swiftaaf_Framework.build/Release/swiftaaf_Framework.build/Objects-normal/arm64/CompoundFileBinary.bc",
+    "object" : "/Volumes/HP_SSD_FX900_Pro /Xcode_WorkSpace/swiftaaf_Framework/Build/Intermediates.noindex/swiftaaf_Framework.build/Release/swiftaaf_Framework.build/Objects-normal/arm64/CompoundFileBinary.o"
+  },
+  "/Volumes/HP_SSD_FX900_Pro /Xcode_WorkSpace/swiftaaf_Framework/swiftaaf_Framework/Core/AAFAudio.swift" : {
+    "index-unit-output-path" : "/swiftaaf_Framework.build/Release/swiftaaf_Framework.build/Objects-normal/arm64/AAFAudio.o",
+    "llvm-bc" : "/Volumes/HP_SSD_FX900_Pro /Xcode_WorkSpace/swiftaaf_Framework/Build/Intermediates.noindex/swiftaaf_Framework.build/Release/swiftaaf_Framework.build/Objects-normal/arm64/AAFAudio.bc",
+    "object" : "/Volumes/HP_SSD_FX900_Pro /Xcode_WorkSpace/swiftaaf_Framework/Build/Intermediates.noindex/swiftaaf_Framework.build/Release/swiftaaf_Framework.build/Objects-normal/arm64/AAFAudio.o"
+  },
+  "/Volumes/HP_SSD_FX900_Pro /Xcode_WorkSpace/swiftaaf_Framework/swiftaaf_Framework/Core/AAFBuiltinModel.swift" : {
+    "index-unit-output-path" : "/swiftaaf_Framework.build/Release/swiftaaf_Framework.build/Objects-normal/arm64/AAFBuiltinModel.o",
+    "llvm-bc" : "/Volumes/HP_SSD_FX900_Pro /Xcode_WorkSpace/swiftaaf_Framework/Build/Intermediates.noindex/swiftaaf_Framework.build/Release/swiftaaf_Framework.build/Objects-normal/arm64/AAFBuiltinModel.bc",
+    "object" : "/Volumes/HP_SSD_FX900_Pro /Xcode_WorkSpace/swiftaaf_Framework/Build/Intermediates.noindex/swiftaaf_Framework.build/Release/swiftaaf_Framework.build/Objects-normal/arm64/AAFBuiltinModel.o"
+  },
+  "/Volumes/HP_SSD_FX900_Pro /Xcode_WorkSpace/swiftaaf_Framework/swiftaaf_Framework/Core/AAFDefaultDefinitions.swift" : {
+    "index-unit-output-path" : "/swiftaaf_Framework.build/Release/swiftaaf_Framework.build/Objects-normal/arm64/AAFDefaultDefinitions.o",
+    "llvm-bc" : "/Volumes/HP_SSD_FX900_Pro /Xcode_WorkSpace/swiftaaf_Framework/Build/Intermediates.noindex/swiftaaf_Framework.build/Release/swiftaaf_Framework.build/Objects-normal/arm64/AAFDefaultDefinitions.bc",
+    "object" : "/Volumes/HP_SSD_FX900_Pro /Xcode_WorkSpace/swiftaaf_Framework/Build/Intermediates.noindex/swiftaaf_Framework.build/Release/swiftaaf_Framework.build/Objects-normal/arm64/AAFDefaultDefinitions.o"
+  },
+  "/Volumes/HP_SSD_FX900_Pro /Xcode_WorkSpace/swiftaaf_Framework/swiftaaf_Framework/Core/AAFDictionary.swift" : {
+    "index-unit-output-path" : "/swiftaaf_Framework.build/Release/swiftaaf_Framework.build/Objects-normal/arm64/AAFDictionary.o",
+    "llvm-bc" : "/Volumes/HP_SSD_FX900_Pro /Xcode_WorkSpace/swiftaaf_Framework/Build/Intermediates.noindex/swiftaaf_Framework.build/Release/swiftaaf_Framework.build/Objects-normal/arm64/AAFDictionary.bc",
+    "object" : "/Volumes/HP_SSD_FX900_Pro /Xcode_WorkSpace/swiftaaf_Framework/Build/Intermediates.noindex/swiftaaf_Framework.build/Release/swiftaaf_Framework.build/Objects-normal/arm64/AAFDictionary.o"
+  },
+  "/Volumes/HP_SSD_FX900_Pro /Xcode_WorkSpace/swiftaaf_Framework/swiftaaf_Framework/Core/AAFEssenceConvenience.swift" : {
+    "index-unit-output-path" : "/swiftaaf_Framework.build/Release/swiftaaf_Framework.build/Objects-normal/arm64/AAFEssenceConvenience.o",
+    "llvm-bc" : "/Volumes/HP_SSD_FX900_Pro /Xcode_WorkSpace/swiftaaf_Framework/Build/Intermediates.noindex/swiftaaf_Framework.build/Release/swiftaaf_Framework.build/Objects-normal/arm64/AAFEssenceConvenience.bc",
+    "object" : "/Volumes/HP_SSD_FX900_Pro /Xcode_WorkSpace/swiftaaf_Framework/Build/Intermediates.noindex/swiftaaf_Framework.build/Release/swiftaaf_Framework.build/Objects-normal/arm64/AAFEssenceConvenience.o"
+  },
+  "/Volumes/HP_SSD_FX900_Pro /Xcode_WorkSpace/swiftaaf_Framework/swiftaaf_Framework/Core/AAFFactory.swift" : {
+    "index-unit-output-path" : "/swiftaaf_Framework.build/Release/swiftaaf_Framework.build/Objects-normal/arm64/AAFFactory.o",
+    "llvm-bc" : "/Volumes/HP_SSD_FX900_Pro /Xcode_WorkSpace/swiftaaf_Framework/Build/Intermediates.noindex/swiftaaf_Framework.build/Release/swiftaaf_Framework.build/Objects-normal/arm64/AAFFactory.bc",
+    "object" : "/Volumes/HP_SSD_FX900_Pro /Xcode_WorkSpace/swiftaaf_Framework/Build/Intermediates.noindex/swiftaaf_Framework.build/Release/swiftaaf_Framework.build/Objects-normal/arm64/AAFFactory.o"
+  },
+  "/Volumes/HP_SSD_FX900_Pro /Xcode_WorkSpace/swiftaaf_Framework/swiftaaf_Framework/Core/AAFFile.swift" : {
+    "index-unit-output-path" : "/swiftaaf_Framework.build/Release/swiftaaf_Framework.build/Objects-normal/arm64/AAFFile.o",
+    "llvm-bc" : "/Volumes/HP_SSD_FX900_Pro /Xcode_WorkSpace/swiftaaf_Framework/Build/Intermediates.noindex/swiftaaf_Framework.build/Release/swiftaaf_Framework.build/Objects-normal/arm64/AAFFile.bc",
+    "object" : "/Volumes/HP_SSD_FX900_Pro /Xcode_WorkSpace/swiftaaf_Framework/Build/Intermediates.noindex/swiftaaf_Framework.build/Release/swiftaaf_Framework.build/Objects-normal/arm64/AAFFile.o"
+  },
+  "/Volumes/HP_SSD_FX900_Pro /Xcode_WorkSpace/swiftaaf_Framework/swiftaaf_Framework/Core/AAFInterpolation.swift" : {
+    "index-unit-output-path" : "/swiftaaf_Framework.build/Release/swiftaaf_Framework.build/Objects-normal/arm64/AAFInterpolation.o",
+    "llvm-bc" : "/Volumes/HP_SSD_FX900_Pro /Xcode_WorkSpace/swiftaaf_Framework/Build/Intermediates.noindex/swiftaaf_Framework.build/Release/swiftaaf_Framework.build/Objects-normal/arm64/AAFInterpolation.bc",
+    "object" : "/Volumes/HP_SSD_FX900_Pro /Xcode_WorkSpace/swiftaaf_Framework/Build/Intermediates.noindex/swiftaaf_Framework.build/Release/swiftaaf_Framework.build/Objects-normal/arm64/AAFInterpolation.o"
+  },
+  "/Volumes/HP_SSD_FX900_Pro /Xcode_WorkSpace/swiftaaf_Framework/swiftaaf_Framework/Core/AAFMXFSequenceWriter.swift" : {
+    "index-unit-output-path" : "/swiftaaf_Framework.build/Release/swiftaaf_Framework.build/Objects-normal/arm64/AAFMXFSequenceWriter.o",
+    "llvm-bc" : "/Volumes/HP_SSD_FX900_Pro /Xcode_WorkSpace/swiftaaf_Framework/Build/Intermediates.noindex/swiftaaf_Framework.build/Release/swiftaaf_Framework.build/Objects-normal/arm64/AAFMXFSequenceWriter.bc",
+    "object" : "/Volumes/HP_SSD_FX900_Pro /Xcode_WorkSpace/swiftaaf_Framework/Build/Intermediates.noindex/swiftaaf_Framework.build/Release/swiftaaf_Framework.build/Objects-normal/arm64/AAFMXFSequenceWriter.o"
+  },
+  "/Volumes/HP_SSD_FX900_Pro /Xcode_WorkSpace/swiftaaf_Framework/swiftaaf_Framework/Core/AAFMetaDictionary.swift" : {
+    "index-unit-output-path" : "/swiftaaf_Framework.build/Release/swiftaaf_Framework.build/Objects-normal/arm64/AAFMetaDictionary.o",
+    "llvm-bc" : "/Volumes/HP_SSD_FX900_Pro /Xcode_WorkSpace/swiftaaf_Framework/Build/Intermediates.noindex/swiftaaf_Framework.build/Release/swiftaaf_Framework.build/Objects-normal/arm64/AAFMetaDictionary.bc",
+    "object" : "/Volumes/HP_SSD_FX900_Pro /Xcode_WorkSpace/swiftaaf_Framework/Build/Intermediates.noindex/swiftaaf_Framework.build/Release/swiftaaf_Framework.build/Objects-normal/arm64/AAFMetaDictionary.o"
+  },
+  "/Volumes/HP_SSD_FX900_Pro /Xcode_WorkSpace/swiftaaf_Framework/swiftaaf_Framework/Core/AAFModelConvenience.swift" : {
+    "index-unit-output-path" : "/swiftaaf_Framework.build/Release/swiftaaf_Framework.build/Objects-normal/arm64/AAFModelConvenience.o",
+    "llvm-bc" : "/Volumes/HP_SSD_FX900_Pro /Xcode_WorkSpace/swiftaaf_Framework/Build/Intermediates.noindex/swiftaaf_Framework.build/Release/swiftaaf_Framework.build/Objects-normal/arm64/AAFModelConvenience.bc",
+    "object" : "/Volumes/HP_SSD_FX900_Pro /Xcode_WorkSpace/swiftaaf_Framework/Build/Intermediates.noindex/swiftaaf_Framework.build/Release/swiftaaf_Framework.build/Objects-normal/arm64/AAFModelConvenience.o"
+  },
+  "/Volumes/HP_SSD_FX900_Pro /Xcode_WorkSpace/swiftaaf_Framework/swiftaaf_Framework/Core/AAFObject.swift" : {
+    "index-unit-output-path" : "/swiftaaf_Framework.build/Release/swiftaaf_Framework.build/Objects-normal/arm64/AAFObject.o",
+    "llvm-bc" : "/Volumes/HP_SSD_FX900_Pro /Xcode_WorkSpace/swiftaaf_Framework/Build/Intermediates.noindex/swiftaaf_Framework.build/Release/swiftaaf_Framework.build/Objects-normal/arm64/AAFObject.bc",
+    "object" : "/Volumes/HP_SSD_FX900_Pro /Xcode_WorkSpace/swiftaaf_Framework/Build/Intermediates.noindex/swiftaaf_Framework.build/Release/swiftaaf_Framework.build/Objects-normal/arm64/AAFObject.o"
+  },
+  "/Volumes/HP_SSD_FX900_Pro /Xcode_WorkSpace/swiftaaf_Framework/swiftaaf_Framework/Core/AAFObjectManager.swift" : {
+    "index-unit-output-path" : "/swiftaaf_Framework.build/Release/swiftaaf_Framework.build/Objects-normal/arm64/AAFObjectManager.o",
+    "llvm-bc" : "/Volumes/HP_SSD_FX900_Pro /Xcode_WorkSpace/swiftaaf_Framework/Build/Intermediates.noindex/swiftaaf_Framework.build/Release/swiftaaf_Framework.build/Objects-normal/arm64/AAFObjectManager.bc",
+    "object" : "/Volumes/HP_SSD_FX900_Pro /Xcode_WorkSpace/swiftaaf_Framework/Build/Intermediates.noindex/swiftaaf_Framework.build/Release/swiftaaf_Framework.build/Objects-normal/arm64/AAFObjectManager.o"
+  },
+  "/Volumes/HP_SSD_FX900_Pro /Xcode_WorkSpace/swiftaaf_Framework/swiftaaf_Framework/Core/AAFParameterConvenience.swift" : {
+    "index-unit-output-path" : "/swiftaaf_Framework.build/Release/swiftaaf_Framework.build/Objects-normal/arm64/AAFParameterConvenience.o",
+    "llvm-bc" : "/Volumes/HP_SSD_FX900_Pro /Xcode_WorkSpace/swiftaaf_Framework/Build/Intermediates.noindex/swiftaaf_Framework.build/Release/swiftaaf_Framework.build/Objects-normal/arm64/AAFParameterConvenience.bc",
+    "object" : "/Volumes/HP_SSD_FX900_Pro /Xcode_WorkSpace/swiftaaf_Framework/Build/Intermediates.noindex/swiftaaf_Framework.build/Release/swiftaaf_Framework.build/Objects-normal/arm64/AAFParameterConvenience.o"
+  },
+  "/Volumes/HP_SSD_FX900_Pro /Xcode_WorkSpace/swiftaaf_Framework/swiftaaf_Framework/Core/AAFQuickTimeSequenceWriter.swift" : {
+    "index-unit-output-path" : "/swiftaaf_Framework.build/Release/swiftaaf_Framework.build/Objects-normal/arm64/AAFQuickTimeSequenceWriter.o",
+    "llvm-bc" : "/Volumes/HP_SSD_FX900_Pro /Xcode_WorkSpace/swiftaaf_Framework/Build/Intermediates.noindex/swiftaaf_Framework.build/Release/swiftaaf_Framework.build/Objects-normal/arm64/AAFQuickTimeSequenceWriter.bc",
+    "object" : "/Volumes/HP_SSD_FX900_Pro /Xcode_WorkSpace/swiftaaf_Framework/Build/Intermediates.noindex/swiftaaf_Framework.build/Release/swiftaaf_Framework.build/Objects-normal/arm64/AAFQuickTimeSequenceWriter.o"
+  },
+  "/Volumes/HP_SSD_FX900_Pro /Xcode_WorkSpace/swiftaaf_Framework/swiftaaf_Framework/Core/AAFTaggedValue.swift" : {
+    "index-unit-output-path" : "/swiftaaf_Framework.build/Release/swiftaaf_Framework.build/Objects-normal/arm64/AAFTaggedValue.o",
+    "llvm-bc" : "/Volumes/HP_SSD_FX900_Pro /Xcode_WorkSpace/swiftaaf_Framework/Build/Intermediates.noindex/swiftaaf_Framework.build/Release/swiftaaf_Framework.build/Objects-normal/arm64/AAFTaggedValue.bc",
+    "object" : "/Volumes/HP_SSD_FX900_Pro /Xcode_WorkSpace/swiftaaf_Framework/Build/Intermediates.noindex/swiftaaf_Framework.build/Release/swiftaaf_Framework.build/Objects-normal/arm64/AAFTaggedValue.o"
+  },
+  "/Volumes/HP_SSD_FX900_Pro /Xcode_WorkSpace/swiftaaf_Framework/swiftaaf_Framework/Core/AAFVideo.swift" : {
+    "index-unit-output-path" : "/swiftaaf_Framework.build/Release/swiftaaf_Framework.build/Objects-normal/arm64/AAFVideo.o",
+    "llvm-bc" : "/Volumes/HP_SSD_FX900_Pro /Xcode_WorkSpace/swiftaaf_Framework/Build/Intermediates.noindex/swiftaaf_Framework.build/Release/swiftaaf_Framework.build/Objects-normal/arm64/AAFVideo.bc",
+    "object" : "/Volumes/HP_SSD_FX900_Pro /Xcode_WorkSpace/swiftaaf_Framework/Build/Intermediates.noindex/swiftaaf_Framework.build/Release/swiftaaf_Framework.build/Objects-normal/arm64/AAFVideo.o"
+  },
+  "/Volumes/HP_SSD_FX900_Pro /Xcode_WorkSpace/swiftaaf_Framework/swiftaaf_Framework/Identifiers/AUID.swift" : {
+    "index-unit-output-path" : "/swiftaaf_Framework.build/Release/swiftaaf_Framework.build/Objects-normal/arm64/AUID.o",
+    "llvm-bc" : "/Volumes/HP_SSD_FX900_Pro /Xcode_WorkSpace/swiftaaf_Framework/Build/Intermediates.noindex/swiftaaf_Framework.build/Release/swiftaaf_Framework.build/Objects-normal/arm64/AUID.bc",
+    "object" : "/Volumes/HP_SSD_FX900_Pro /Xcode_WorkSpace/swiftaaf_Framework/Build/Intermediates.noindex/swiftaaf_Framework.build/Release/swiftaaf_Framework.build/Objects-normal/arm64/AUID.o"
+  },
+  "/Volumes/HP_SSD_FX900_Pro /Xcode_WorkSpace/swiftaaf_Framework/swiftaaf_Framework/Identifiers/MobID.swift" : {
+    "index-unit-output-path" : "/swiftaaf_Framework.build/Release/swiftaaf_Framework.build/Objects-normal/arm64/MobID.o",
+    "llvm-bc" : "/Volumes/HP_SSD_FX900_Pro /Xcode_WorkSpace/swiftaaf_Framework/Build/Intermediates.noindex/swiftaaf_Framework.build/Release/swiftaaf_Framework.build/Objects-normal/arm64/MobID.bc",
+    "object" : "/Volumes/HP_SSD_FX900_Pro /Xcode_WorkSpace/swiftaaf_Framework/Build/Intermediates.noindex/swiftaaf_Framework.build/Release/swiftaaf_Framework.build/Objects-normal/arm64/MobID.o"
+  },
+  "/Volumes/HP_SSD_FX900_Pro /Xcode_WorkSpace/swiftaaf_Framework/swiftaaf_Framework/Properties/AAFProperty.swift" : {
+    "index-unit-output-path" : "/swiftaaf_Framework.build/Release/swiftaaf_Framework.build/Objects-normal/arm64/AAFProperty.o",
+    "llvm-bc" : "/Volumes/HP_SSD_FX900_Pro /Xcode_WorkSpace/swiftaaf_Framework/Build/Intermediates.noindex/swiftaaf_Framework.build/Release/swiftaaf_Framework.build/Objects-normal/arm64/AAFProperty.bc",
+    "object" : "/Volumes/HP_SSD_FX900_Pro /Xcode_WorkSpace/swiftaaf_Framework/Build/Intermediates.noindex/swiftaaf_Framework.build/Release/swiftaaf_Framework.build/Objects-normal/arm64/AAFProperty.o"
+  },
+  "/Volumes/HP_SSD_FX900_Pro /Xcode_WorkSpace/swiftaaf_Framework/swiftaaf_Framework/Support/AAFError.swift" : {
+    "index-unit-output-path" : "/swiftaaf_Framework.build/Release/swiftaaf_Framework.build/Objects-normal/arm64/AAFError.o",
+    "llvm-bc" : "/Volumes/HP_SSD_FX900_Pro /Xcode_WorkSpace/swiftaaf_Framework/Build/Intermediates.noindex/swiftaaf_Framework.build/Release/swiftaaf_Framework.build/Objects-normal/arm64/AAFError.bc",
+    "object" : "/Volumes/HP_SSD_FX900_Pro /Xcode_WorkSpace/swiftaaf_Framework/Build/Intermediates.noindex/swiftaaf_Framework.build/Release/swiftaaf_Framework.build/Objects-normal/arm64/AAFError.o"
+  },
+  "/Volumes/HP_SSD_FX900_Pro /Xcode_WorkSpace/swiftaaf_Framework/swiftaaf_Framework/Support/BigUInt.swift" : {
+    "index-unit-output-path" : "/swiftaaf_Framework.build/Release/swiftaaf_Framework.build/Objects-normal/arm64/BigUInt.o",
+    "llvm-bc" : "/Volumes/HP_SSD_FX900_Pro /Xcode_WorkSpace/swiftaaf_Framework/Build/Intermediates.noindex/swiftaaf_Framework.build/Release/swiftaaf_Framework.build/Objects-normal/arm64/BigUInt.bc",
+    "object" : "/Volumes/HP_SSD_FX900_Pro /Xcode_WorkSpace/swiftaaf_Framework/Build/Intermediates.noindex/swiftaaf_Framework.build/Release/swiftaaf_Framework.build/Objects-normal/arm64/BigUInt.o"
+  },
+  "/Volumes/HP_SSD_FX900_Pro /Xcode_WorkSpace/swiftaaf_Framework/swiftaaf_Framework/Support/BinaryPrimitives.swift" : {
+    "index-unit-output-path" : "/swiftaaf_Framework.build/Release/swiftaaf_Framework.build/Objects-normal/arm64/BinaryPrimitives.o",
+    "llvm-bc" : "/Volumes/HP_SSD_FX900_Pro /Xcode_WorkSpace/swiftaaf_Framework/Build/Intermediates.noindex/swiftaaf_Framework.build/Release/swiftaaf_Framework.build/Objects-normal/arm64/BinaryPrimitives.bc",
+    "object" : "/Volumes/HP_SSD_FX900_Pro /Xcode_WorkSpace/swiftaaf_Framework/Build/Intermediates.noindex/swiftaaf_Framework.build/Release/swiftaaf_Framework.build/Objects-normal/arm64/BinaryPrimitives.o"
+  },
+  "/Volumes/HP_SSD_FX900_Pro /Xcode_WorkSpace/swiftaaf_Framework/swiftaaf_Framework/Support/LRUCache.swift" : {
+    "index-unit-output-path" : "/swiftaaf_Framework.build/Release/swiftaaf_Framework.build/Objects-normal/arm64/LRUCache.o",
+    "llvm-bc" : "/Volumes/HP_SSD_FX900_Pro /Xcode_WorkSpace/swiftaaf_Framework/Build/Intermediates.noindex/swiftaaf_Framework.build/Release/swiftaaf_Framework.build/Objects-normal/arm64/LRUCache.bc",
+    "object" : "/Volumes/HP_SSD_FX900_Pro /Xcode_WorkSpace/swiftaaf_Framework/Build/Intermediates.noindex/swiftaaf_Framework.build/Release/swiftaaf_Framework.build/Objects-normal/arm64/LRUCache.o"
+  },
+  "/Volumes/HP_SSD_FX900_Pro /Xcode_WorkSpace/swiftaaf_Framework/swiftaaf_Framework/Support/Rational.swift" : {
+    "index-unit-output-path" : "/swiftaaf_Framework.build/Release/swiftaaf_Framework.build/Objects-normal/arm64/Rational.o",
+    "llvm-bc" : "/Volumes/HP_SSD_FX900_Pro /Xcode_WorkSpace/swiftaaf_Framework/Build/Intermediates.noindex/swiftaaf_Framework.build/Release/swiftaaf_Framework.build/Objects-normal/arm64/Rational.bc",
+    "object" : "/Volumes/HP_SSD_FX900_Pro /Xcode_WorkSpace/swiftaaf_Framework/Build/Intermediates.noindex/swiftaaf_Framework.build/Release/swiftaaf_Framework.build/Objects-normal/arm64/Rational.o"
+  },
+  "/Volumes/HP_SSD_FX900_Pro /Xcode_WorkSpace/swiftaaf_Framework/swiftaaf_Framework/swiftaaf_Framework.swift" : {
+    "index-unit-output-path" : "/swiftaaf_Framework.build/Release/swiftaaf_Framework.build/Objects-normal/arm64/swiftaaf_Framework.o",
+    "llvm-bc" : "/Volumes/HP_SSD_FX900_Pro /Xcode_WorkSpace/swiftaaf_Framework/Build/Intermediates.noindex/swiftaaf_Framework.build/Release/swiftaaf_Framework.build/Objects-normal/arm64/swiftaaf_Framework.bc",
+    "object" : "/Volumes/HP_SSD_FX900_Pro /Xcode_WorkSpace/swiftaaf_Framework/Build/Intermediates.noindex/swiftaaf_Framework.build/Release/swiftaaf_Framework.build/Objects-normal/arm64/swiftaaf_Framework.o"
+  }
+}
