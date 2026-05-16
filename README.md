@@ -5,13 +5,7 @@ SwiftAAF Framework is a native Swift framework for reading, writing, and generat
 ## Build
 
 ```sh
-xcodebuild -project swiftaaf_Framework.xcodeproj -scheme swiftaaf_Framework -configuration Debug -destination 'platform=macOS' build
-```
-
-## Test
-
-```sh
-xcodebuild -project swiftaaf_Framework.xcodeproj -scheme swiftaaf_Framework -configuration Debug -destination 'platform=macOS' test
+xcodebuild -project swiftaaf_Framework.xcodeproj -scheme swiftaaf_Framework -configuration Release -destination 'platform=macOS' build
 ```
 
 ## Basic Usage
